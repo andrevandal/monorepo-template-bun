@@ -1,0 +1,24 @@
+language: "typescript"
+
+project:
+  name: "Hello Package"
+  description: "A example package."
+  channel: ""
+  owner: ""
+  maintainers: []
+
+tasks:
+  build:
+    command: "tsdown"
+    inputs:
+      - "src/**/*"
+    outputs:
+      - "dist"
+
+  publish:
+    command: 'echo "Project published!"'
+    options:
+      runInCI: true
+
+  run:
+    command: "bun src/index.ts"

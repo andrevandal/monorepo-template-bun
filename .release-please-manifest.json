@@ -1,0 +1,5 @@
+{
+  ".": "1.11.0",
+  "packages/hello": "1.3.0",
+  "apps/hello-world": "1.4.0"
+}

@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.options.json",
+  "files": [],
+  "references": [
+    {
+      "path": "apps/hello-world"
+    },
+    {
+      "path": "packages/hello"
+    },
+    {
+      "path": "tools/hello-world"
+    }
+  ]
+}

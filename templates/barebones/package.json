@@ -1,0 +1,29 @@
+---
+force: true
+---
+
+{
+  "name": "{{ name | kebab_case }}",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:types",
+    "tsdown": "^0.15.12",
+    "typescript": "catalog:typescript"
+  },
+  "keywords": [],
+  "author": "Lemon Energy",
+  "license": "MIT",
+  "packageManager": "bun@1.3.6"
+}

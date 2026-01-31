@@ -1,0 +1,25 @@
+language: "typescript"
+
+project:
+  name: "Hello World Module"
+  description: "A example module."
+  channel: ""
+  owner: ""
+  maintainers: []
+
+tasks:
+  build:
+    command: "tsdown"
+    inputs:
+      - "src/**/*"
+    outputs:
+      - "dist"
+    deps:
+      - "hello:build"
+
+  exec:
+    command: "node dist/index.js"
+    inputs:
+      - "dist/**/*"
+    deps:
+      - "build"

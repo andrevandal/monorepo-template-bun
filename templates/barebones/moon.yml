@@ -1,0 +1,18 @@
+language: "typescript"
+
+project:
+  name: "Barebones"
+  description: "A barebones typescript project."
+  channel: ""
+  owner: ""
+  maintainers: []
+
+tasks:
+  build:
+    command: "tsdown"
+    inputs:
+      - "src/**/*"
+    outputs:
+      - "dist"
+    deps:
+      - "~:build"

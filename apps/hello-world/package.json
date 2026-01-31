@@ -1,0 +1,28 @@
+{
+  "name": "@apps/hello-world",
+  "version": "1.4.0",
+  "description": "",
+  "keywords": [],
+  "license": "MIT",
+  "author": "Lemon Energy",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@packages/hello": "workspace:^"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:types",
+    "tsdown": "^0.15.12",
+    "typescript": "catalog:typescript"
+  },
+  "packageManager": "bun@1.3.6"
+}

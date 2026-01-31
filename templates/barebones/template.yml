@@ -1,0 +1,16 @@
+$schema: ../../.moon/cache/schemas/template.json
+description: A barebones template for a new tool project. Contains bun, typescript and moon setup.
+title: Barebones Project
+id: barebones
+destination: /{{ workspace }}/{{ name | split(pat="/") | last }}
+variables:
+  name:
+    type: "string"
+    default: ""
+    required: true
+    prompt: "Project name? (format: @my-scope/my-project)"
+  workspace:
+    type: "string"
+    default: ""
+    required: true
+    prompt: "Workspace? (packages | apps)"
