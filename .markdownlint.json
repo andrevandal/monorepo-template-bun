@@ -1,0 +1,23 @@
+{
+  "no-duplicate-heading": {
+    "siblings_only": true
+  },
+  "no-multiple-blanks": false,
+  "line-length": false,
+  "no-bare-urls": false,
+  "no-space-in-emphasis":false,
+  "ol-prefix": {"style": "ordered"},
+  "fenced-code-language": false,
+    "strong-style": {
+    "style": "asterisk"
+  },
+  "table-pipe-style": {
+    "style": "leading_and_trailing"
+  },
+  "ul-style": {
+    "style": "dash"
+  },
+    "hr-style": {
+    "style": "---"
+  }
+}
